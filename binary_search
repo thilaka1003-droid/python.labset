@@ -1,0 +1,22 @@
+numbers=[]
+n=int(input())
+for i in range(n):
+    num=int(input())
+    numbers.append(num)
+key=int(input("Enter key element"))
+low=0
+high=len(numbers)-1
+found=False
+while low<=high:
+    mid=(low+high)//2
+    if numbers[mid]==key:
+        print("Element found at position ",mid+1)
+        found=True
+        break
+    elif numbers[mid]<key:
+        low=mid+1
+    else:
+        high=mid-1
+    if not found:
+        print("Element not found")
+
